@@ -58,7 +58,7 @@ h2:focus{outline:none}
 .perfil p{font-size:15px;color:var(--suave)}
 .anterior{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--borde);margin-top:16px;padding-top:12px;font-size:15px}
 
-.barra-superior{display:flex;align-items:center;gap:12px;font-size:15px}
+.barra-superior{position:sticky;top:0;z-index:1;background:var(--fondo);display:flex;align-items:center;gap:12px;font-size:15px}
 .barra-superior > :first-child{margin-right:auto}
 .reloj{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
 .reloj.poco{background:var(--texto);color:var(--fondo);padding:0 10px;border-radius:4px}
